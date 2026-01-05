@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Clone</title>"
+  <style>
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: white;
+      display: flex;
+
+    }
+    .navbar{
+      background-color: white;
+      padding: 10px 20px;
+      display: flex;
+      gap: 15px;
+      overflow-x: auto;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+
+    
+    .sidebar {
+      width: 200px;
+      background-color: white;
+      height: 100vh;
+      padding-top: 20px;
+      box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+      flex: 1 ;
+  
+    }
+
+    .sidebar h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: red;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+      color: white;
+    }
+
+    .sidebar ul li {
+      padding: 15px 25px;
+      color: black;
+      cursor: pointer;
+      font-weight: 500;
+    }
+
+    .sidebar ul li:hover {
+      background-color: white;
+    }
+
+    
+    .main {
+      margin-left: 50px;
+      padding: 20px;
+      flex: 5;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    
+    
+    .search-box {
+      
+      display: flex;
+      gap: 10px;
+      margin-right: 20px;
+      position:relative;
+      right: 500px;
+      
+
+
+
+      
+    }
+
+    .search-box input {
+      padding: 8px 12px;
+      width: 250px;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      outline: none;
+      
+    }
+
+    
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .video-card {
+      background-color:white;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+
+    .video-card:hover {
+      transform: scale(1.03);
+    }
+
+    .video-card iframe {
+      width: 100%;
+      height: 160px;
+      border: none;
+    }
+
+    .video-info {
+      padding: 10px;
+    }
+
+    .video-info h3 {
+      margin: 0;
+      font-size: 16px;
+      color: #000;
+    }
+
+    .video-info p {
+      margin: 5px 0;
+      color: #555;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  
+  <div class="sidebar">
+    <h2>YouTube</h2>
+    <ul>
+      <li>Home</li>
+      <li>Shorts</li>
+      <li>Subscriptions</li>
+      <hr>
+      <li><b>You </b></li>
+      <li>History</li>
+      <li>Your Videos</li>
+      <li>Watch Later</li>
+      <li>Playlist</li>
+      <li>Liked videos</li>
+      <li>Downloads</li>
+      <hr>
+      <li><b>Explore</b></li>
+      <li>Gaming</li>
+      <li>Learning</li>
+      <li>Sports</li>
+      <li>Movies & Shows</li>
+      <li>Live</li>
+      <li>Report History</li>
+      <li>Help</li>
+      <li>Send Feedback</li>
+      <li>Keyboard Shortcuts</li>
+      <li>Settings</li>
+      <li>Log out</li>
+
+    </ul>
+  </div>
+  <div class="main">
+    <div class="header">
+      <h1>YouTube</h1>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search">
+      </div>
+    </div>
+    <div class ="navbar">
+      <nav>
+        <button>All</button>
+        <button>Mixes</button>
+        <button>Music</button>    
+        <button>Live</button>
+        <button>Cricket</button>
+        <button>Comedy</button>
+        <button>News</button>
+        <button>Movies</button>
+        <button>Cooking</button>
+        <button>Podcasts</button>
+        <button>Education</button>
+        <button>Sports</button>
+        <button>Technology</button>
+        <button>Fashion</button>
+        <button>Travel</button>
+        
+        
+      </nav>
+    </div>
+    <hr>
+
+    <div class="video-grid">
+      <div class="video-card">
+        <iframe  src="https://www.youtube.com/embed/NhWQE9hbT_o?si=w0AQe-vQZDmHeGTb"></iframe>
+        <div class="video-info">
+          <h3>Osama Hunt</h3>
+          <p>America • 2.3B views</p>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/bPclcA-0Sow?si=IChWmu0Lyy4uFagE"></iframe>
+        <div class="video-info">
+          <h3>Tarak mehta ka ooltha chasma </h3>
+          <p>Jethiya • 54M views</p>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <iframe  src="https://www.youtube.com/embed/tqcjHzcagn0?si=_voaHSzVY2fS2piL"></iframe>
+        <div class="video-info">
+          <h3>Sahi nashe chunoo</h3>
+          <p>Ranveer Allahbadia• 1.2M views</p>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/SqG5BHwKSSM?si=QYtcj3ZNo3up3Q7X"></iframe>
+        <div class="video-info">
+          <h3>Nitish Rajput</h3>
+          <p>India spy inside Pakistan</p>
+        </div>
+      </div>
+
+      <div class="video-card">
+       <iframe  src="https://www.youtube.com/embed/3yiWqnKl7lQ?si=0haqHvkp8i6W6vhz"></iframe>
+        <div class="video-info">
+          <h3>icc</h3>
+          <p>T20 World Cup </p>
+        </div>
+      </div>
+
+      <div class="video-card">
+       <iframe src="https://www.youtube.com/embed/gVoNRtJUbu8?si=UepSs213LEXvKsju"></iframe>
+        <div class="video-info">
+          <h3>Motivation </h3>
+          <p>Virat KOhli</p>
+        </div>
+      </div>
+      <div class="video-card">
+       <iframe src="https://www.youtube.com/embed/5MgBikgcWnY?si=Z0kX4b1kKXJHjv0O"></iframe>
+        <div class="video-info">
+          <h3>Motivation </h3>
+          <p>Shiv Khera</p>
+        </div>
+      </div>
+          
+    </div>
+  </div>
+</body>
+</html>
